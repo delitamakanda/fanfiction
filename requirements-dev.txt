@@ -22,7 +22,7 @@ django-celery-beat==2.9.0
 django-cors-headers==4.9.0
 django-debug-toolbar==7.0.0
 django-filter==25.2
-django-markdownx==4.0.9
+django-markdownx==4.0.11
 django-multiselectfield==1.0.1
 django-storages==1.14.6
 django-stubs==6.1.1
