@@ -49,7 +49,7 @@ packaging==26.2
 pillow==13.0.0
 prompt_toolkit==3.0.53
 psutil==7.2.2
-pycparser==3.0
+pycparser==3.12
 pydyf==0.12.1
 PyJWT==2.15.0
 pyphen==0.17.2
